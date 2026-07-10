@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Remote control / IR signal icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Remote body -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M44,44
+            L64,44
+            C67,44 69,46 69,49
+            L69,80
+            C69,83 67,85 64,85
+            L44,85
+            C41,85 39,83 39,80
+            L39,49
+            C39,46 41,44 44,44Z" />
+    <!-- Buttons -->
+    <path
+        android:fillColor="#FF6200EE"
+        android:pathData="M50,52 h8 v6 h-8 Z" />
+    <path
+        android:fillColor="#FF6200EE"
+        android:pathData="M46,64 h6 v6 h-6 Z" />
+    <path
+        android:fillColor="#FF6200EE"
+        android:pathData="M56,64 h6 v6 h-6 Z" />
+    <path
+        android:fillColor="#FF6200EE"
+        android:pathData="M46,74 h6 v6 h-6 Z" />
+    <path
+        android:fillColor="#FF6200EE"
+        android:pathData="M56,74 h6 v6 h-6 Z" />
+    <!-- IR signal waves -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M73,40 C78,35 78,27 73,22 L71,24 C75,28 75,34 71,38Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M80,45 C88,37 88,23 80,15 L78,17 C85,24 85,36 78,43Z" />
+</vector>

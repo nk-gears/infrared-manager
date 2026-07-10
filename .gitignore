@@ -1,0 +1,17 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Keystore — never commit real keystores or secrets
+*.jks
+*.keystore
+keystore-secrets.json
+!gradle/wrapper/gradle-wrapper.jar
+build

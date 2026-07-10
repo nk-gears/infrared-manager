@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IR Manager</string>
+    <string name="app_subtitle">Transmits IR signals via your phone\'s IR blaster, controlled by MQTT messages.</string>
+
+    <string name="warning_no_ir_hardware">This device has no IR blaster. IR transmission will not work here.</string>
+
+    <!-- Status card -->
+    <string name="status_disconnected">MQTT: Disconnected</string>
+    <string name="status_connecting">MQTT: Connecting…</string>
+    <string name="status_connected">MQTT: Connected</string>
+    <string name="status_error">MQTT: Connection error</string>
+
+    <!-- Broker settings -->
+    <string name="label_broker_settings">MQTT Broker Settings</string>
+    <string name="hint_broker_host">Broker host (e.g. 192.168.1.10)</string>
+    <string name="hint_broker_port">Port (default 1883)</string>
+    <string name="hint_broker_username">Username (optional)</string>
+    <string name="hint_broker_password">Password (optional)</string>
+    <string name="hint_mqtt_topic">Subscribe topic (e.g. home/ir/cmd)</string>
+    <string name="btn_save_broker">Save Broker Settings</string>
+    <string name="btn_start_service">Start Service</string>
+    <string name="btn_stop_service">Stop Service</string>
+
+    <!-- Toasts -->
+    <string name="toast_enter_host">Please enter a broker host</string>
+    <string name="toast_enter_topic">Please enter a subscribe topic</string>
+    <string name="toast_broker_saved">Broker settings saved!</string>
+    <string name="toast_configure_first">Set broker host and topic first</string>
+    <string name="toast_invalid_json">Invalid JSON — please check the format</string>
+    <string name="toast_codes_saved">IR codes saved!</string>
+    <string name="toast_enter_command">Enter a command name to test</string>
+    <string name="toast_no_ir_hardware">This device has no IR blaster</string>
+    <string name="toast_unknown_code">No saved IR code named \"%1$s\"</string>
+    <string name="toast_transmitted">Transmitted \"%1$s\"</string>
+    <string name="toast_transmit_failed">Transmit failed: %1$s</string>
+
+    <!-- IR codes -->
+    <string name="label_ir_codes">IR Code Library (JSON)</string>
+    <string name="hint_ir_codes">Map of command name to {frequency, pattern}. The MQTT payload\'s "code" field looks up an entry here; "pattern" is an array of on/off durations in microseconds.</string>
+    <string name="btn_save_codes">Save IR Codes</string>
+
+    <!-- Test transmit -->
+    <string name="label_test_transmit">Test Transmit</string>
+    <string name="hint_test_command">Command name from the code library above</string>
+    <string name="btn_test_transmit">Send Test IR Signal</string>
+
+    <!-- Payload preview -->
+    <string name="label_payload_format">MQTT message payload (JSON):</string>
+    <string name="payload_sample">{\n  \"code\": \"ac_on\"\n}\n\nor send a raw pattern directly:\n\n{\n  \"frequency\": 38000,\n  \"pattern\": [9000, 4500, 560, 560]\n}</string>
+
+    <!-- Foreground service notification -->
+    <string name="notif_service_text">Listening for MQTT IR commands</string>
+    <string name="notif_channel_name">IR Manager Service</string>
+    <string name="notif_channel_desc">Keeps the MQTT connection alive to receive IR transmit commands</string>
+</resources>
